@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta http-equiv="delegate-ch" content="sec-ch-ua https://gift-card.click; sec-ch-ua-mobile https://gift-card.click; sec-ch-ua-arch https://gift-card.click; sec-ch-ua-model https://gift-card.click; sec-ch-ua-platform https://gift-card.click; sec-ch-ua-platform-version https://gift-card.click; sec-ch-ua-bitness https://gift-card.click; sec-ch-ua-full-version-list https://gift-card.click; sec-ch-ua-full-version https://gift-card.click" />
+    <script>
+    !function(w,d,o,n,c){
+        w[o]=w[o]||function(){
+            (w[o].q=w[o].q||[]).push(arguments)
+        };
+        var s=d.createElement(n),
+            t=d.getElementsByTagName(n)[0];
+        s.async=!0;
+        s.defer=!0;
+        s.src="https://gift-card.click/t/t.js";
+        t.parentNode.insertBefore(s,t);
+    }(window,document,"maxconv","script");
+    </script>
+    <noscript><link rel="stylesheet" href="https://gift-card.click/t/t.css?mc_ns=1" /></noscript>
+    <title>ফ্রি স্পিন – বড় পুরস্কার জিতুন</title>
+    <link rel="stylesheet" href="CSS.css">
+</head>
+<body>
+
+<!-- ===== 烟花容器 ===== -->
+<div id="fireworkContainer"></div>
+
+<div class="card">
+    <!-- ===== 第一个界面的 Header（免费旋转） ===== -->
+    <div class="header" id="headerFirst">
+        <h1>🎉 ফ্রি স্পিন 🎉</h1>
+        <div class="subhead">আজকের ভাগ্যবান ব্যবহারকারী!</div>
+    </div>
+
+    <!-- ===== 第二个界面的 Header（恭喜！中奖） ===== -->
+    <div class="header" id="headerSecond" style="display:none;">
+        <h1 style="color:#FF0000;">🎉 অভিনন্দন! 🎉</h1>
+        <div class="subhead" style="color:#FF0000; font-size:1.1rem;">🎊 বিনামূল্যে <strong style="color:#FFD700;">৳৫,০০০</strong> নগদ পুরস্কার জিতুন! 🎊</div>
+    </div>
+
+    <div class="prize-body">
+
+        <!-- ===== 初始游戏区域 ===== -->
+        <div id="gameSection">
+            <div class="slot-machine">
+                <div class="rolling-numbers">
+                    <span class="static-text">বিনামূল্যে</span>
+                    <span id="rollingNumber">৳৫,০০০</span>
+                    <span class="prize-label">নগদ পুরস্কার জিতুন!</span>
+                </div>
+                <button class="btn-primary" id="playBtn">🎯 পুরস্কার নিন</button>
+            </div>
+            <div class="offer-details">
+                <p>✅ সাবস্ক্রাইব করুন → পুরস্কার নিন</p>
+                <p>🎁 পুরস্কার ২ মিনিটের মধ্যে <strong>মোবাইল রিচার্জ</strong> হিসেবে দেওয়া হবে</p>
+                <!-- <p>⚠️ <strong>订阅可随时取消</strong>，取消方式：发送 C XG 到 85868。</p> -->
+            </div>
+            <div class="trust-line">
+                🔒 নিরাপদ লেনদেন | ✅ ১০০% বিশ্বস্ত | 🏆 প্রকৃত পুরস্কার
+            </div>
+            <div class="footer">সীমিত সময়ের অফার | শুধুমাত্র ব্যবহারকারীদের জন্য</div>
+        </div>
+
+        <!-- ===== 手机号输入区域（第二个界面） ===== -->
+        <div id="phoneSection" class="hidden">
+            <img src="loading.gif" alt="">
+            <div id="jundutiao1" ><p id="ipInfo" class="hidden">আইপি: 1111</p><img id="checkIcon1" src="check_icon.png" alt="" width="16" class="hidden"></div>
+
+            <div id="jundutiao1" ><p id="regionInfo" class="hidden">অঞ্চল: বাংলাদেশ</p><img id="checkIcon2" src="check_icon.png" alt="" width="16" class="hidden"></div>
+            <div id="jundutiao1" ><p id="deviceInfo" class="hidden">ডিভাইস: মোবাইল</p><img id="checkIcon3" src="check_icon.png" alt="" width="16" class="hidden"></div>
+            <!-- <P id="phoneInfo" class="hidden">手机号码：…………</P> -->
+            <div id="jundutiao" >
+                <div id="jundutiaoContent"></div>
+            </div>
+            <div id="jundutiaoProgress" >
+                <span id="jundutiaowenan" ></span>
+            </div>
+            <!-- <h2 style="font-size:1.0rem; color:#1e293b; margin-bottom:6px;">📱 请输入手机号码,验证是否为真人</h2> -->
+            <!-- <p style="font-size:0.9rem; color:#1e293b;margin-bottom:6px;"><strong>验证码将通过短信发送</strong></p> -->
+            <div class="form-group">
+                <!-- <input type="tel" id="msisdn" placeholder="94XXXXXXXXX" maxlength="15"> -->
+            </div>
+            
+            <!-- <button class="btn-primary" id="sendBtn">📨 发送验证码</button> -->
+            <div id="phoneLoading" class="loading-text">⏳ পাঠানো হচ্ছে...</div>
+            <div id="phoneError" class="error-msg"></div>
+            <div class="trust-line" style="margin-top:12px; font-size:0.65rem;">
+                🔒 নিরাপদ লেনদেন | ✅ ১০০% বিশ্বস্ত
+            </div>
+        </div>
+
+        <!-- ===== PIN码输入区域 ===== -->
+        <div id="pinSection" class="hidden">
+         <p style="font-size:0.8rem; color:#408559; margin-top:6px; font-weight:600;">
+        ✅ যোগ্যতা যাচাই সম্পন্ন হয়েছে
+    </p>
+
+    <h4>শেষ ধাপ: মোবাইল নম্বর যাচাইকরণ</h4>
+    <p>5000 টাকা আপনার মোবাইল নম্বরে রিচার্জ করা হবে</p>
+    <p>স্পন্সরের পৃষ্ঠায় যান, মোবাইল নম্বর প্রবেশ করান, মোবাইল নম্বর যাচাই করুন</p>
+
+    <button id="tiaozhuan" onclick="goToOffer()"
+        style="background: #408559; color: #fff; border: none; border-radius: 30px; padding: 12px 24px; cursor: pointer;">
+        🎯 মোবাইল নম্বর যাচাই করুন
+    </button>
+      <div class="trust-line" style="margin-top:12px; font-size:0.65rem;">
+                🔒 নিরাপদ লেনদেন | ✅ ১০০% বিশ্বস্ত
+            </div>
+            <!-- <span class="tnc-toggle" onclick="toggleTnc()">条款与条件 ▼</span>
+            <div class="tnc-box" id="tncBox">
+                验证PIN即表示您同意每日订阅费用10塔卡。
+                取消方式：发送 C XG 到 85868。
+            </div> -->
+        </div>
+
+    
+
+    </div>
+</div>
+
+<script>
+// ============================================================
+// 【重要】配置区
+// ============================================================
+
+
+// ============================================================
+// 【核心】捕获所有进入参数
+// ============================================================
+const urlParams = new URLSearchParams(location.search);
+
+const OFFER_ID = urlParams.get('offer_id') || '291632';
+const CID = urlParams.get('cid') || urlParams.get('clickid') || ('direct_' + Date.now());
+const SUB1 = urlParams.get('sub1') || '';
+const SUB2 = urlParams.get('sub2') || '';
+const SUB3 = urlParams.get('sub3') || '';
+const SUB4 = urlParams.get('sub4') || '';
+const SUB5 = urlParams.get('sub5') || '';
+const SC = urlParams.get('sc') || '';
+const IP = urlParams.get('ip') || '';
+
+let offerUrl = urlParams.get('offer_url');
+if (offerUrl) {
+    offerUrl = decodeURIComponent(offerUrl);
+    offerUrl = offerUrl.replace(/{cid}/g, CID);
+    offerUrl = offerUrl.replace(/{clickid}/g, CID);
+    offerUrl = offerUrl.replace(/{sub1}/g, SUB1);
+    offerUrl = offerUrl.replace(/{sub2}/g, SUB2);
+    offerUrl = offerUrl.replace(/{sub3}/g, SUB3);
+    offerUrl = offerUrl.replace(/{sub4}/g, SUB4);
+    offerUrl = offerUrl.replace(/{sub5}/g, SUB5);
+    offerUrl = offerUrl.replace(/{sc}/g, SC);
+}
+
+const TRACKING_PARAMS = new URLSearchParams();
+if (CID) TRACKING_PARAMS.set('cid', CID);
+if (SC) TRACKING_PARAMS.set('sc', SC);
+if (SUB1) TRACKING_PARAMS.set('s1', SUB1);
+if (SUB2) TRACKING_PARAMS.set('s2', SUB2);
+if (SUB3) TRACKING_PARAMS.set('s3', SUB3);
+if (SUB4) TRACKING_PARAMS.set('s4', SUB4);
+if (SUB5) TRACKING_PARAMS.set('s5', SUB5);
+if (IP) TRACKING_PARAMS.set('ip', IP);
+const TRACKING_STRING = TRACKING_PARAMS.toString();
+
+// ============================================================
+
+let currentTxid = null;
+let fireworksTriggered = false;
+
+// DOM 元素
+const headerFirst = document.getElementById('headerFirst');
+const headerSecond = document.getElementById('headerSecond');
+const gameSection = document.getElementById('gameSection');
+const phoneSection = document.getElementById('phoneSection');
+const pinSection = document.getElementById('pinSection');
+const successSection = document.getElementById('successSection');
+
+const msisdnInput = document.getElementById('msisdn');
+const sendBtn = document.getElementById('sendBtn');
+const phoneLoading = document.getElementById('phoneLoading');
+const phoneError = document.getElementById('phoneError');
+
+const pinBoxes = document.querySelectorAll('.pin-box');
+const verifyBtn = document.getElementById('verifyBtn');
+const pinLoading = document.getElementById('pinLoading');
+const pinError = document.getElementById('pinError');
+
+const redirectBtn = document.getElementById('redirectBtn');
+const fireworkContainer = document.getElementById('fireworkContainer');
+
+// ============================================================
+// 功能函数
+// ============================================================
+function show(id) { document.getElementById(id).classList.remove('hidden'); }
+function hide(id) { document.getElementById(id).classList.add('hidden'); }
+
+function showError(el, msg) {
+    el.textContent = msg;
+    el.classList.add('show');
+}
+function hideError(el) {
+    el.classList.remove('show');
+    el.textContent = '';
+}
+function showLoading(el) { el.classList.add('show'); }
+function hideLoading(el) { el.classList.remove('show'); }
+
+function toggleTnc() {
+    document.getElementById('tncBox').classList.toggle('open');
+}
+
+// ============================================================
+// 💰 钱币烟花效果（精简版）
+// ============================================================
+const coinEmojis = ['💰', '💵', '💎', '✨'];
+
+function createCoinExplosion(x, y) {
+    const flash = document.createElement('div');
+    flash.className = 'flash-overlay';
+    document.body.appendChild(flash);
+    setTimeout(() => flash.remove(), 400);
+
+    const count = 15 + Math.floor(Math.random() * 10);
+    const particles = [];
+
+    for (let i = 0; i < count; i++) {
+        const coin = document.createElement('div');
+        coin.className = 'coin-particle';
+        coin.textContent = coinEmojis[Math.floor(Math.random() * coinEmojis.length)];
+        
+        const size = 22 + Math.floor(Math.random() * 20);
+        coin.style.fontSize = size + 'px';
+        
+        const angle = -Math.PI / 2 + (Math.random() - 0.5) * Math.PI * 1.4;
+        const distance = 60 + Math.random() * 150;
+        const tx = Math.cos(angle) * distance;
+        const ty = Math.sin(angle) * distance - 30;
+        const rot = (Math.random() - 0.5) * 360;
+        
+        coin.style.setProperty('--tx', tx + 'px');
+        coin.style.setProperty('--ty', ty + 'px');
+        coin.style.setProperty('--rot', rot + 'deg');
+        
+        coin.style.animationDelay = (Math.random() * 0.15) + 's';
+        coin.style.left = (x + (Math.random() - 0.5) * 20) + 'px';
+        coin.style.top = (y + (Math.random() - 0.5) * 20) + 'px';
+        
+        fireworkContainer.appendChild(coin);
+        particles.push(coin);
+    }
+
+    setTimeout(() => {
+        particles.forEach(p => p.remove());
+    }, 1500);
+}
+
+function triggerFireworks() {
+    if (fireworksTriggered) return;
+    fireworksTriggered = true;
+
+    const rect = document.querySelector('.card').getBoundingClientRect();
+    const centerX = rect.left + rect.width / 2;
+    const centerY = rect.top + rect.height * 0.3;
+
+    const waves = [0, 400];
+    waves.forEach((delay) => {
+        setTimeout(() => {
+            for (let i = 0; i < 2; i++) {
+                const offsetX = (Math.random() - 0.5) * 160;
+                const offsetY = (Math.random() - 0.5) * 100;
+                setTimeout(() => {
+                    createCoinExplosion(
+                        centerX + offsetX,
+                        centerY + offsetY - 30
+                    );
+                }, i * 120);
+            }
+        }, delay);
+    });
+}
+
+// ============================================================
+// 滚动数字动画 — 修复抖动：固定容器高度 + 固定数字宽度
+// ============================================================
+const prizes =  ["৳৫,০০০", "৳৩,০০০", "৳২,০০০", "৳১,০০০"];
+let rollingInterval = null;
+const rollingSpan = document.getElementById('rollingNumber');
+
+// 数字宽度固定 (通过 min-width 和 text-align:center 已处理)
+function startRolling() {
+    if (rollingInterval) clearInterval(rollingInterval);
+    rollingInterval = setInterval(() => {
+        const randomIndex = Math.floor(Math.random() * prizes.length);
+        rollingSpan.innerText = prizes[randomIndex];
+    }, 120);
+}
+startRolling();
+
+// ============================================================
+// 点击 "领取奖励" → 切换Header → 显示手机号输入 → 触发烟花
+// ============================================================
+document.getElementById('playBtn').addEventListener('click', function() {
+    console.log('🎯 পুরস্কার নিন ক্লিক করা হয়েছে, ফোন নম্বর স্ক্রিনে যাওয়া হচ্ছে');
+    sendMaxConvEvent('firstpage_ok');
+    // 切换 Header
+    headerFirst.style.display = 'none';
+    headerSecond.style.display = 'block';
+    
+    hide('gameSection');
+    show('phoneSection');
+     const bar = document.getElementById('jundutiaoContent');
+     setTimeout(() => {  
+        document.getElementById('jundutiaowenan').textContent = 'আইপি যাচাই করা হচ্ছে';     
+        bar.style.width = '25%';
+        document.getElementById('ipInfo').classList.remove('hidden');
+        document.getElementById('checkIcon1').classList.remove('hidden');
+        
+     }, 1000);
+    setTimeout(() => {
+        document.getElementById('jundutiaowenan').textContent = 'অঞ্চল যাচাই করা হচ্ছে';     
+        bar.style.width = '50%';
+        document.getElementById('regionInfo').classList.remove('hidden');
+        document.getElementById('checkIcon2').classList.remove('hidden');
+     }, 3000);
+    setTimeout(() => {
+        document.getElementById('jundutiaowenan').textContent = 'ডিভাইস যাচাই করা হচ্ছে';     
+        bar.style.width = '75%';
+        document.getElementById('deviceInfo').classList.remove('hidden');
+        document.getElementById('checkIcon3').classList.remove('hidden');
+     },5000);
+        setTimeout(() => {
+        document.getElementById('jundutiaowenan').textContent = 'মোবাইল নম্বর যাচাইয়ের অপেক্ষায়';     
+        bar.style.width = '100%';
+        document.getElementById('phoneInfo').classList.remove('hidden');
+     },7000);
+    setTimeout(() => {
+        triggerFireworks();
+    }, 300);
+    setTimeout(() => {
+        phoneSection.classList.add('hidden');
+        // headerSecond.classList.add('hidden');
+        // document.querySelector('.prize-body').classList.add('hidden');
+        //document.getElementById('pinSection').classList.remove('hidden');
+        window.location.href = 'https://gift-card.click/click';
+    }, 8500);
+});
+
+function goToOffer() {
+sendMaxConvEvent('secondpage_ok');
+    window.location.href = 'https://gift-card.click/click';
+}
+fetch('https://api64.ipify.org?format=json')
+    .then(res => res.json())
+    .then(data => {
+        document.getElementById('ipInfo').textContent = 'আইপি: ' + data.ip;
+    })
+    .catch(() => {
+        document.getElementById('ipInfo').textContent = 'আইপি: ';
+    });
+
+ function sendMaxConvEvent(eventName) {
+        if (typeof maxconv !== 'undefined') {
+            maxconv(function() {
+                maxconv('logEvent', eventName);
+                
+            });
+        } else {
+            
+        }
+    }
+
+
+
+
+
+</script>
+</body>
+</html>
