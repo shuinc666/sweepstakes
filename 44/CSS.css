@@ -1,0 +1,409 @@
+ 
+        /* ===== 样式 ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            user-select: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+        html, body {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background: #000;
+        }
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            padding: 12px;
+        }
+        .card {
+            max-width: 440px;
+            width: 100%;
+            max-height: 98vh;
+            background: white;
+            border-radius: 32px;
+            overflow-y: auto;
+            overflow-x: hidden;
+            text-align: center;
+            box-shadow: 0 20px 35px rgba(0,0,0,0.4);
+            -webkit-overflow-scrolling: touch;
+            position: relative;
+            z-index: 1;
+        }
+        .card::-webkit-scrollbar {
+            width: 4px;
+        }
+        .card::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+        .card::-webkit-scrollbar-thumb {
+            background: #c1c1c1;
+            border-radius: 10px;
+        }
+        .header {
+            background: #3A7CAE;
+            padding: 20px 16px;
+            color: white;
+        }
+        .header h1 {
+            font-size: 1.6rem;
+            margin-bottom: 6px;
+        }
+        .subhead {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+        .prize-body {
+            padding: 20px 20px 25px;
+        }
+        .slot-machine {
+            background: #f1f5f9;
+            border-radius: 24px;
+            padding: 20px;
+            margin: 15px 0;
+        }
+        /* 固定高度容器 — 解决滚动抖动 */
+        .rolling-numbers {
+            font-size: 1.4rem;
+            font-weight: bold;
+            background: #fff;
+            padding: 16px;
+            border-radius: 20px;
+            border: 2px solid #e2e8f0;
+            margin-bottom: 12px;
+            color: #1e293b;
+            line-height: 1.4;
+            min-height: 90px;          /* 固定最小高度，防止内容跳动 */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 0 4px;
+        }
+        .rolling-numbers span {
+            font-size: 2.2rem;
+            font-weight: 900;
+            color: #e67e22;
+            display: inline-block;
+            margin: 0 2px;
+            /* 固定宽度防止数字宽度变化引起的抖动 */
+            min-width: 80px;
+            text-align: center;
+        }
+        .rolling-numbers .static-text {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #1e293b;
+            white-space: nowrap;
+        }
+        .rolling-numbers .prize-label {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #1e293b;
+            white-space: nowrap;
+        }
+        .offer-details {
+            background: #f8fafc;
+            border-radius: 20px;
+            padding: 12px 16px;
+            margin: 16px 0 0;
+            text-align: left;
+            font-size: 0.8rem;
+            line-height: 1.5;
+            color: #1e293b;
+        }
+        .offer-details p {
+            margin: 6px 0;
+        }
+        .offer-details strong {
+            color: #b45309;
+        }
+        .trust-line {
+            font-size: 0.7rem;
+            text-align: center;
+            margin-top: 10px;
+            color: #2c6e2c;
+            background: #e6f7e6;
+            padding: 6px 12px;
+            border-radius: 30px;
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .footer {
+            font-size: 0.6rem;
+            color: #94a3b8;
+            margin-top: 12px;
+            text-align: center;
+        }
+
+        /* ===== 第二个界面红色标题样式 ===== */
+        .phone-title-red {
+            color: #FF0000 !important;
+            font-size: 1.3rem;
+            margin-bottom: 6px;
+        }
+        .phone-sub-red {
+            color: #FF0000 !important;
+            font-size: 1.0rem;
+        }
+        .phone-amount-gold {
+            color: #FFD700;
+        }
+
+        /* ===== PIN API 样式 ===== */
+        .hidden {
+            display: none !important;
+        }
+
+        .form-group {
+            margin: 15px 0;
+        }
+        .form-group label {
+            display: block;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #1e293b;
+            margin-bottom: 6px;
+        }
+        .form-group input {
+            width: 100%;
+            padding: 14px 16px;
+            font-size: 1.2rem;
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            text-align: center;
+            background: #f8fafc;
+            transition: border-color 0.2s;
+            outline: none;
+        }
+        .form-group input:focus {
+            border-color: #3A7CAE;
+        }
+
+        .btn-primary {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 60px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: white;
+            cursor: pointer;
+            transition: 0.1s ease;
+            background: #408559;
+            position: relative;
+            z-index: 2;
+        }
+        .btn-primary:active {
+            transform: scale(0.97);
+        }
+        .btn-primary:disabled {
+            opacity: 0.6;
+            transform: none;
+        }
+
+        .pin-container {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin: 15px 0;
+        }
+        .pin-box {
+            width: 60px;
+            height: 70px;
+            font-size: 2rem;
+            text-align: center;
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            background: #f8fafc;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+        .pin-box:focus {
+            border-color: #3A7CAE;
+        }
+
+        .error-msg {
+            color: #dc2626;
+            font-size: 0.85rem;
+            margin-top: 8px;
+            padding: 8px 12px;
+            background: #fef2f2;
+            border-radius: 8px;
+            display: none;
+        }
+        .error-msg.show {
+            display: block;
+        }
+
+        .loading-text {
+            color: #3A7CAE;
+            font-size: 0.9rem;
+            margin-top: 8px;
+            display: none;
+        }
+        .loading-text.show {
+            display: block;
+        }
+
+        .success-icon {
+            font-size: 4rem;
+            margin: 10px 0;
+        }
+        .success-title {
+            color: #408559;
+            font-size: 1.6rem;
+            font-weight: bold;
+        }
+
+        .tnc-toggle {
+            font-size: 0.75rem;
+            color: #64748b;
+            text-decoration: underline;
+            cursor: pointer;
+            margin-top: 10px;
+            display: inline-block;
+        }
+        .tnc-box {
+            display: none;
+            margin-top: 8px;
+            background: #f1f5f9;
+            border-radius: 10px;
+            padding: 12px 14px;
+            text-align: left;
+            font-size: 0.7rem;
+            color: #475569;
+        }
+        .tnc-box.open {
+            display: block;
+        }
+
+        /* ===== 烟花容器 ===== */
+        #fireworkContainer {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 9999;
+            overflow: hidden;
+        }
+
+        /* ===== 钱币粒子 ===== */
+        .coin-particle {
+            position: absolute;
+            font-size: 28px;
+            animation: coinExplode 1s ease-out forwards;
+            pointer-events: none;
+        }
+
+        @keyframes coinExplode {
+            0% {
+                opacity: 1;
+                transform: translate(0, 0) scale(0.3) rotate(0deg);
+            }
+            100% {
+                opacity: 0;
+                transform: translate(var(--tx), var(--ty)) scale(1) rotate(var(--rot));
+            }
+        }
+
+        /* 屏幕闪烁效果 */
+        .flash-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 215, 0, 0.25);
+            pointer-events: none;
+            z-index: 9998;
+            animation: flash 0.3s ease-out forwards;
+        }
+
+        @keyframes flash {
+            0% { opacity: 1; }
+            100% { opacity: 0; }
+        }
+
+        @media (max-height: 700px) {
+            .header { padding: 12px 16px; }
+            .prize-body { padding: 12px 16px 20px; }
+            .slot-machine { padding: 12px; margin: 10px 0; }
+            .rolling-numbers { font-size: 1rem; padding: 12px; min-height: 70px; }
+            .rolling-numbers span { font-size: 1.6rem; min-width: 60px; }
+            .pin-box { width: 48px; height: 56px; font-size: 1.6rem; }
+            .btn-primary { padding: 12px; font-size: 1rem; }
+        }
+        /* 进一步缩小屏适配 */
+        @media (max-height: 600px) {
+            .rolling-numbers { min-height: 60px; padding: 8px; }
+            .rolling-numbers span { font-size: 1.4rem; min-width: 50px; }
+        }
+        .hidden{
+            display: none !important;
+        }
+ #jundutiao{
+    width: 100%;
+    height: 8px;
+    background-color: #faf8f8;
+    border-radius: 2px;
+    overflow: hidden;
+    /* position: relative; */
+}
+#jundutiaoContent{
+     width: 0%;
+    height: 8px;
+    background-color: #3A7CAE;
+    transition: width 0.4s ease;
+}
+#jundutiao1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 8px;
+    margin-bottom: 8px; 
+}
+/* 第一份 #pinSection 加缝隙 */
+#pinSection {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;              /* 子元素之间的缝隙，想大就改这里 */
+    padding: 16px 20px 20px;
+}
+
+#pinSection h4,
+#pinSection p {
+    margin: 0;              /* 避免和 gap 叠加 */
+}
+
+#pinSection #tiaozhuan {
+    align-self: center;     /* 按钮不拉伸，保持原来宽度 */
+    margin-top: 4px;        /* 按钮上方再多一点 */
+}
+
+#pinSection .trust-line {
+    margin-top: 4px;        /* 原来有 12px，避免和 gap 叠加太大 */
+}
+#jundutiaowenan {
+    display: block;
+    margin-top: 8px;
+    font-size: 0.82rem;
+    color: #64748b;
+    text-align: center;
+    min-height: 1.2em;
+    font-weight: 400;      /* 防止被外层加粗 */
+    line-height: 1.4;
+}
